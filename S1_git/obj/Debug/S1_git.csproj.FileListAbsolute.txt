@@ -1,0 +1,7 @@
+C:\Users\UPN\Downloads\S1\S1_git\S1_git\bin\Debug\S1_git.exe.config
+C:\Users\UPN\Downloads\S1\S1_git\S1_git\bin\Debug\S1_git.exe
+C:\Users\UPN\Downloads\S1\S1_git\S1_git\bin\Debug\S1_git.pdb
+C:\Users\UPN\Downloads\S1\S1_git\S1_git\obj\Debug\S1_git.csproj.AssemblyReference.cache
+C:\Users\UPN\Downloads\S1\S1_git\S1_git\obj\Debug\S1_git.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Downloads\S1\S1_git\S1_git\obj\Debug\S1_git.exe
+C:\Users\UPN\Downloads\S1\S1_git\S1_git\obj\Debug\S1_git.pdb
